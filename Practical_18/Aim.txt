@@ -1,0 +1,6 @@
+Practical 18
+
+Aim: Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+Concept Used:
+The break statement terminates the nearest loop immediately, continue skips the remaining statements of the current iteration and jumps to the next iteration, and goto transfers control unconditionally to a labelled statement. Even numbers are those which give remainder 0 when divided by 2 (i % 2 == 0). In part (a) each Fibonacci term is the sum of the previous two terms.

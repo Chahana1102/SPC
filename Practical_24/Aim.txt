@@ -1,0 +1,6 @@
+Practical 24
+
+Aim: Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays
+
+Concept Used:
+Two matrices A (r1 x c1) and B (r2 x c2) can be multiplied only if the number of columns of the first matrix is equal to the number of rows of the second matrix (c1 = r2). The resultant matrix C has r1 rows and c2 columns, and each element is calculated as C[i][j] = sum of A[i][k] * B[k][j] for k = 0 to c1 - 1. This requires three nested loops.

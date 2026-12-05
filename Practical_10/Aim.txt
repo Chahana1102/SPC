@@ -1,0 +1,6 @@
+Practical 10
+
+Aim: Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Concept Used:
+Decision-making statements execute a block of code depending on a condition. The if-else-if ladder checks conditions one after another from top to bottom and executes the block of the first true condition. The switch statement selects one of many cases based on the value of an integer or character expression; break is used to leave the switch after a case is executed, and default handles all other values.

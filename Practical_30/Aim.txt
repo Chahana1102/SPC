@@ -1,0 +1,6 @@
+Practical 30
+
+Aim: Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+Concept Used:
+A string in C is a character array terminated by the null character (\0). The header file string.h provides ready-made functions: strlen() returns the length of a string, strcpy() copies one string into another, strcat() appends one string to another, and strcmp() compares two strings (returns 0 if they are equal). The function strrev() is not part of standard C (it is available only in some compilers), so a reverse function is written by the user. A menu-driven program uses a do-while loop with a switch statement to repeat the choices until the user selects Exit.

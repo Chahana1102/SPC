@@ -1,0 +1,6 @@
+Practical 4
+
+Aim: Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used:
+The scanf() function reads formatted input from the keyboard and printf() prints formatted output. Format specifiers such as %d (int), %f (float) and %s (string) tell the functions the type of data. Field width and precision (for example %-10s, %6.2f) are used to align and format the output neatly. Escape sequences such as \n and \t are used for a new line and a tab space.

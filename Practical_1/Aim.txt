@@ -1,0 +1,7 @@
+Practical 1
+
+Aim: Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program. Understand program structure, preprocessors, and compilation flow.
+
+Concept Used:
+Installing C compiler and setting up IDE:
+Concepts: Compiler installation, IDE setup, writing and running a simple C program.

@@ -1,0 +1,6 @@
+Practical 29
+
+Aim: Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Concept Used:
+In this program both concepts are combined. An array of structures (struct Employee emp[5]) stores the records of five employees, and each structure contains arrays as members (the character arrays name and department store strings). The data of the i-th employee is accessed as emp[i].name, emp[i].salary, etc.

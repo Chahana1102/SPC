@@ -1,0 +1,6 @@
+Practical 15
+
+Aim: Write the following programs using switch case statement:
+
+Concept Used:
+The switch statement compares the value of an expression with the case labels. Multiple case labels can share the same block (fall-through) which is useful for vowels: a, e, i, o, u. For checking the sign of a number, the relational expressions are converted to an integer value (1, -1 or 0) so that the switch statement can be used. The function tolower() from ctype.h converts the alphabet to lower case so that both cases are handled.

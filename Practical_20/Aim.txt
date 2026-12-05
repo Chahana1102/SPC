@@ -1,0 +1,6 @@
+Practical 20
+
+Aim: Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+Concept Used:
+User-defined functions break a program into smaller reusable modules. Arguments can be passed by value (a copy of the value is passed, so the original is not changed) or by reference using pointers (the address is passed, so the original variables can be modified). The swap function therefore uses pointers, while factorial() and isPrime() use call by value and return a result. The factorial of n is n! = 1 x 2 x 3 x ... x n.

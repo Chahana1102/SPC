@@ -1,0 +1,6 @@
+Practical 7
+
+Aim: Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+Concept Used:
+Operators are symbols that perform operations on operands. Arithmetic operators perform calculations, relational operators (<, >, ==, !=) compare two values and return 1 (true) or 0 (false), and logical operators (&&, ||, !) combine conditions. Assignment operators (=, +=, -=) store values in variables, and increment/decrement operators (++, --) increase or decrease a value by one. Bitwise operators (&, |, ^, ~, <<, >>) work on the individual bits of integers.

@@ -1,0 +1,6 @@
+Practical 21
+
+Aim: Experiment with auto, static, register, and extern variables.
+
+Concept Used:
+Storage classes define the scope, lifetime and default value of a variable. An auto variable is local to its block and is created every time the block is entered. A static variable is created once and retains its value between function calls. A register variable is stored in a CPU register (if available) for fast access. An extern variable is declared to refer to a global variable that is defined elsewhere, in the same or another file.

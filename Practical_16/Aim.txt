@@ -1,0 +1,6 @@
+Practical 16
+
+Aim: Write a program to print the following patterns:
+
+Concept Used:
+Pattern programs use nested loops: the outer loop controls the rows and the inner loop controls the columns (the characters printed in each row). For the left triangle, row i prints i stars. For the right-aligned triangle, row i first prints (n - i) leading spaces and then i stars, which pushes the stars to the right.

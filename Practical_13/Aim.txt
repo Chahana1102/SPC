@@ -1,0 +1,6 @@
+Practical 13
+
+Aim: Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used:
+Digits of a number are separated by repeatedly using the remainder operator (n % 10) to get the last digit and integer division (n / 10) to remove it. Each time a digit is removed the digit counter is incremented. The reverse is built by multiplying the current reverse by 10 and adding the extracted digit: rev = rev * 10 + digit.

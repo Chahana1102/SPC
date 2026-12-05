@@ -1,0 +1,6 @@
+Practical 8
+
+Aim: Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Concept Used:
+The conditional (ternary) operator ?: is the shorthand form of if-else. Its syntax is: condition ? expression1 : expression2; if the condition is true expression1 is evaluated, otherwise expression2. Type casting converts a value from one data type to another. It can be implicit (done automatically by the compiler) or explicit using the cast operator, for example (float)a or (int)f.

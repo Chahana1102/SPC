@@ -1,0 +1,6 @@
+Practical 2
+
+Aim: Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+Concept Used:
+Every C program starts execution from the main() function. The printf() function, declared in the header file stdio.h, is used to display output on the screen. Comments are ignored by the compiler and are used to document the code: // is used for a single-line comment and /* ... */ for a multi-line comment. Each statement in C ends with a semicolon (;) and a block of code is enclosed within curly braces { }.

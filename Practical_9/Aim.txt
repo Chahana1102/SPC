@@ -1,0 +1,6 @@
+Practical 9
+
+Aim: Write a program to evaluate each of the following equations. (i) V = u + at. (ii) S = ut+1/2at² (iii) T=2*a+√b+9c (iv) H=√b²+p²
+
+Concept Used:
+The program evaluates formulas by translating mathematical expressions into C expressions using operators and the library functions of math.h. The function sqrt() returns the square root of a number. Care must be taken with operator precedence and with integer division: 1/2 gives 0 in C, so 0.5 or 1.0/2 must be used. If compiling on Linux/GCC from the command line, the math library is linked using the -lm option.

@@ -1,0 +1,6 @@
+Practical 23
+
+Aim: Practice while an array of integers is given, find all duplicates in the array.
+
+Concept Used:
+A duplicate element is a value that occurs more than once in an array. The program uses nested loops: for every element, the remaining elements are compared with it and the occurrences are counted. A visited[] array is maintained so that every duplicate value is printed only once, along with the number of times it appears.

@@ -1,0 +1,6 @@
+Practical 26
+
+Aim: Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concept Used:
+A structure is a user-defined data type that groups variables of different data types under a single name, declared using the struct keyword. The members of a structure are accessed using the dot (.) operator. An array of structures is used to store the records of multiple students, where every element of the array is one student record.

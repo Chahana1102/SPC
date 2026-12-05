@@ -1,0 +1,6 @@
+Practical 28
+
+Aim: Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used:
+A complex number has a real part and an imaginary part and is written as a + bi. A structure Complex with two float members (real and imag) is used to store a complex number. To add two complex numbers, the real parts are added together and the imaginary parts are added together: (a + bi) + (c + di) = (a + c) + (b + d)i.

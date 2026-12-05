@@ -1,0 +1,6 @@
+Practical 11
+
+Aim: Create a program using while loop to print the sum of first n natural numbers.
+
+Concept Used:
+A while loop is an entry-controlled loop: the condition is checked before every iteration and the body executes as long as the condition is true. A loop needs initialisation of the counter, a condition and an update statement (i++) to avoid an infinite loop. Here the counter i runs from 1 to n and every value is added to the variable sum.

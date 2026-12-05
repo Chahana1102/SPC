@@ -1,0 +1,6 @@
+Practical 27
+
+Aim: Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used:
+A structure Distance with the members feet and inch is used to represent a distance. After adding the corresponding members of the two distances, the inches are checked: since 1 foot = 12 inches, if the total inches are 12 or more, the extra feet are added to feet (sum.inch / 12) and the remaining inches are kept (sum.inch % 12).

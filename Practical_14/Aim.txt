@@ -1,0 +1,6 @@
+Practical 14
+
+Aim: Implement a program to generate the Fibonacci series.
+
+Concept Used:
+The Fibonacci series is a sequence in which every term is the sum of the previous two terms, starting with 0 and 1: 0, 1, 1, 2, 3, 5, 8, 13, ... The program keeps two variables for the previous terms, computes the next term as their sum and then shifts the values forward in every iteration of the for loop.

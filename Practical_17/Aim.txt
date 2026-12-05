@@ -1,0 +1,6 @@
+Practical 17
+
+Aim: Write the program to print the following pattern:
+
+Concept Used:
+In this pattern the element in row i and column j is the product i * j, so the pattern is the multiplication table matrix of order 6. The outer for loop runs for the rows (i = 1 to 6) and the inner for loop runs for the columns (j = 1 to 6). The format specifier %-4d is used to print every number in a field of fixed width so that the columns are aligned.
